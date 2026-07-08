@@ -1,0 +1,26 @@
+# Compiled executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Build folders
+build/
+bin/
+
+# VS Code
+.vscode/
+
+# Code::Blocks
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Saved application data
+data/airport.dat
