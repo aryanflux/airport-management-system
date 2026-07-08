@@ -188,6 +188,12 @@ Aryan
 ### Generated Ticket
 ![Ticket](screenshots/ticket.png)
 
+### Flight Report
+![Ticket](screenshots/flightreport.png)
+
+### Flight Status Board
+![Ticket](screenshots/flightstatus_board.png)
+
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
