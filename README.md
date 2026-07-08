@@ -175,7 +175,7 @@ Linux / macOS:
 ## Author
 
 Aryan 
-(Developed this as a data structures and C programming roject)
+(Developed this as a data structures and C programming project)
 
 ## Screenshots
 
